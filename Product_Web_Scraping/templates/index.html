@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProductScraper | Amazon & Flipkart</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🛒 ProductScraper</div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="#products">Products</a>
+        <a href="#compare">Compare</a>
+        <a href="#scraping">Scraping</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p class="tag">PYTHON • FLASK • BEAUTIFULSOUP</p>
+    <h1>Find Products. Compare Prices.</h1>
+    <p class="subtitle">
+        Search sample product data from Amazon and Flipkart and compare
+        prices, ratings and reviews in one place.
+    </p>
+
+    <div class="search-box">
+        <input id="searchInput" type="text"
+               placeholder="Search Laptop, iPhone, Headphones...">
+
+        <select id="platformSelect">
+            <option value="Both">Amazon + Flipkart</option>
+            <option value="Amazon">Amazon</option>
+            <option value="Flipkart">Flipkart</option>
+        </select>
+
+        <button id="searchBtn">🔍 Search</button>
+    </div>
+</section>
+
+<section class="stats">
+    <div><strong>2</strong><span>Platforms</span></div>
+    <div><strong>8</strong><span>Demo Products</span></div>
+    <div><strong>BS4</strong><span>Parser</span></div>
+    <div><strong>CSV</strong><span>Storage</span></div>
+</section>
+
+<section id="products" class="section">
+    <div class="section-heading">
+        <div>
+            <p class="tag">AVAILABLE PRODUCTS</p>
+            <h2>Product Results</h2>
+        </div>
+
+        <select id="sortSelect">
+            <option value="default">Sort: Default</option>
+            <option value="price">Sort: Price Low → High</option>
+            <option value="rating">Sort: Rating High → Low</option>
+        </select>
+    </div>
+
+    <div id="status" class="status">Loading products...</div>
+    <div id="productGrid" class="product-grid"></div>
+</section>
+
+<section id="compare" class="section dark-section">
+    <p class="tag">COMPARE AMAZON & FLIPKART</p>
+    <h2>Price Comparison</h2>
+    <p>Search for the same product to see prices from both platforms.</p>
+    <div id="comparison" class="comparison"></div>
+</section>
+
+<section id="scraping" class="section">
+    <p class="tag">WEB SCRAPING WORKFLOW</p>
+    <h2>How the Project Works</h2>
+
+    <div class="workflow">
+        <div><span>01</span><b>Request</b><small>Get permitted HTML</small></div>
+        <div><span>02</span><b>Parse</b><small>BeautifulSoup</small></div>
+        <div><span>03</span><b>Extract</b><small>Name, price, rating</small></div>
+        <div><span>04</span><b>Store</b><small>CSV file</small></div>
+        <div><span>05</span><b>Display</b><small>Flask website</small></div>
+    </div>
+</section>
+
+<section id="about" class="section about">
+    <p class="tag">ABOUT PROJECT</p>
+    <h2>Product Web Scraping</h2>
+    <p>
+        This college project demonstrates how product information can be
+        collected from permitted web pages, parsed with BeautifulSoup,
+        stored in CSV and displayed through a Flask web application.
+    </p>
+    <div class="tech-list">
+        <span>Python</span>
+        <span>Flask</span>
+        <span>BeautifulSoup</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>CSV</span>
+    </div>
+</section>
+
+<footer>
+    Product Web Scraping Project • College Demonstration
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

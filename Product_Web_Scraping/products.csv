@@ -1,0 +1,9 @@
+platform,name,category,price,rating,reviews,image,link
+Amazon,HP 15 Laptop,Laptop,55999,4.3,1250,https://via.placeholder.com/300x220?text=HP+Laptop,https://www.amazon.in/
+Amazon,iPhone 15,Mobile,54999,4.5,2380,https://via.placeholder.com/300x220?text=iPhone+15,https://www.amazon.in/
+Amazon,Sony WH-1000XM5,Headphones,29990,4.6,870,https://via.placeholder.com/300x220?text=Sony+Headphones,https://www.amazon.in/
+Amazon,Boat Rockerz 450,Headphones,1499,4.2,3200,https://via.placeholder.com/300x220?text=Boat+450,https://www.amazon.in/
+Flipkart,Lenovo IdeaPad 3,Laptop,48999,4.2,980,https://via.placeholder.com/300x220?text=Lenovo+Laptop,https://www.flipkart.com/
+Flipkart,iPhone 15,Mobile,53999,4.4,2100,https://via.placeholder.com/300x220?text=iPhone+15,https://www.flipkart.com/
+Flipkart,Noise Smartwatch,Smartwatch,2499,4.1,1450,https://via.placeholder.com/300x220?text=Smartwatch,https://www.flipkart.com/
+Flipkart,Boat Rockerz 450,Headphones,1399,4.2,2900,https://via.placeholder.com/300x220?text=Boat+450,https://www.flipkart.com/
